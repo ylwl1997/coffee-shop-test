@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>拾光咖啡 · Morning Light Coffee</title>
+<meta name="description" content="拾光咖啡——城市街角的精品咖啡馆。手冲、意式、甜点，每天现磨新鲜豆子。">
+<style>
+  :root{
+    --bg:#f7f2ea; --ink:#2b2118; --muted:#7a6a58; --accent:#9c6b3f;
+    --card:#fffdf9; --line:#e6dcc9;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+  header{background:linear-gradient(135deg,#2b2118 0%,#4a3524 60%,#9c6b3f 100%);color:#f7f2ea;padding:88px 24px 96px;text-align:center}
+  header h1{font-size:2.6rem;letter-spacing:.12em}
+  header p{margin-top:14px;color:#d9c8b2;font-size:1.05rem}
+  nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:28px;justify-content:center;padding:14px 0;z-index:9}
+  nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+  nav a:hover{color:var(--accent)}
+  main{max-width:960px;margin:0 auto;padding:56px 24px}
+  h2{font-size:1.6rem;margin-bottom:24px;padding-left:14px;border-left:4px solid var(--accent)}
+  section{margin-bottom:72px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{font-size:1.1rem;margin-bottom:6px}
+  .price{color:var(--accent);font-weight:700}
+  .card p{color:var(--muted);font-size:.92rem}
+  .hours li{list-style:none;display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:10px 2px;color:var(--muted)}
+  .hours b{color:var(--ink)}
+  footer{text-align:center;padding:40px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+  .hero-btn{display:inline-block;margin-top:28px;background:var(--accent);color:#fff;padding:12px 34px;border-radius:999px;text-decoration:none;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<header>
+  <h1>拾光咖啡</h1>
+  <p>MORNING LIGHT COFFEE · 城市街角的一杯认真</p>
+  <a class="hero-btn" href="#menu">查看菜单</a>
+</header>
+<nav>
+  <a href="#menu">招牌菜单</a>
+  <a href="#about">关于我们</a>
+  <a href="#visit">到店时间</a>
+</nav>
+<main>
+  <section id="menu">
+    <h2>招牌菜单</h2>
+    <div class="grid">
+      <div class="card"><h3>耶加雪菲 · 手冲 <span class="price">¥38</span></h3><p>水洗埃塞俄比亚豆，柑橘与茉莉花香，浅烘现磨。</p></div>
+      <div class="card"><h3>桂花拿铁 <span class="price">¥32</span></h3><p>双份浓缩配自制桂花糖浆，秋天的味道提前到。</p></div>
+      <div class="card"><h3>海盐脏脏咖 <span class="price">¥30</span></h3><p>冰博克牛奶、海盐奶盖、浓缩浇淋，咸甜交锋。</p></div>
+      <div class="card"><h3>巴斯克芝士 <span class="price">¥26</span></h3><p>每日现烤，焦香表皮流心内芯，配黑咖最佳。</p></div>
+      <div class="card"><h3>可颂三明治 <span class="price">¥28</span></h3><p>48 小时发酵黄油可颂，夹班尼迪克蛋与烟熏三文鱼。</p></div>
+      <div class="card"><h3>气泡美式 <span class="price">¥25</span></h3><p>冷萃遇上汤力水与青柠，夏天的第一口气泡。</p></div>
+    </div>
+  </section>
+  <section id="about">
+    <h2>关于我们</h2>
+    <div class="card">
+      <p>拾光咖啡开在一栋老洋房的拐角处。我们自己烘焙、自己拉花、自己写每日菜单板。店里只有十二个座位，豆子每周只进一次货——卖完为止，绝不隔夜。来的时候记得抬头看门口的木牌：今天烘的是哥伦比亚。</p>
+    </div>
+  </section>
+  <section id="visit">
+    <h2>到店时间</h2>
+    <ul class="hours">
+      <li><b>周一至周五</b><span>08:00 – 20:00</span></li>
+      <li><b>周六至周日</b><span>09:00 – 21:00</span></li>
+      <li><b>地址</b><span>上海市徐汇区武康路 113 号拐角</span></li>
+    </ul>
+  </section>
+</main>
+<footer>© 2026 拾光咖啡 Morning Light Coffee · 由 游小二CODE 建站流水线驱动</footer>
+</body>
+</html>
